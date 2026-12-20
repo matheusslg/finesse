@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "finesse",
+  "description": "UI/UX craft skills for Claude Code",
+  "owner": { "name": "matheusslg", "url": "https://github.com/matheusslg" },
+  "plugins": [
+    {
+      "name": "finesse",
+      "description": "Named micro-interactions, animation principles for interfaces, UX laws and app navigation patterns",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}
