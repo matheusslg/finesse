@@ -39,7 +39,14 @@ Same prompt (a small project-settings page), same model, with and without finess
 
 ## Related skills
 
-Worth pairing with, as recommended by Sergio Cardenas (@designbysergio): canvas-design (posters), GSAP skills (animation), Hallmark (websites), Emil Kowalski's design engineering skill (interaction details) and Three.js skills (3D).
+finesse covers motion, interaction details and UX rules. For overall visual direction, pair it with:
+
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill): reads the brief and picks a real design direction instead of the generic website.
+- [Impeccable](https://github.com/pbakaus/impeccable): commands like polish, audit and critique to pull a UI away from the defaults.
+- [Frontend Design](https://github.com/anthropics/skills): Anthropic's skill, which names the common AI design defaults.
+- [Hallmark](https://github.com/Nutlope/hallmark): builds pages from design themes and checks them in a browser for AI tells.
+
+Also recommended by Sergio Cardenas (@designbysergio): canvas-design (posters), GSAP skills (animation), Emil Kowalski's design engineering skill (interaction details) and Three.js skills (3D).
 
 ## Credits
 

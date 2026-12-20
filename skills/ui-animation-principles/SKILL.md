@@ -34,6 +34,8 @@ Animation should shrink as usage grows:
 ## Avoid the AI look
 Coding models produce UIs that look alike across projects: the same bounce, the same gradients, the same details. Give each project its own motion personality (calm, snappy or playful) and visual direction, and set those as tokens instead of taking defaults.
 
+Common visual defaults to choose on purpose, not by habit: cream background with a serif display face and a terracotta accent; near-black with a single acid-green accent; newspaper-style layouts with hairline rules; rows of identical rounded SaaS cards; all-caps eyebrow labels and an arrow on every button.
+
 ## Starting tokens
 ```css
 :root {
@@ -55,3 +57,4 @@ Coding models produce UIs that look alike across projects: the same bounce, the 
 - The 12 principles: Frank Thomas and Ollie Johnston, *The Illusion of Life: Disney Animation*.
 - Their UI framing was prompted by Charles Liu (@charles.unemployed on Instagram), "20 principles of UX & animation" (Nov 2026), who credits Raphael Salaja's userinterface.wiki and Emil Kowalski (frequency of use).
 - AI-built UIs converging on one look: Lucas Montano (@lucasmontano on Instagram), Dec 2026.
+- The visual defaults list: Anthropic's frontend-design skill (anthropics/skills), as shown by Simplifying AI (@simplifyinai on Instagram), Dec 2026.
