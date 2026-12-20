@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "finesse",
+  "version": "0.1.0",
+  "description": "UI/UX craft skills: named micro-interactions, animation principles for interfaces, UX laws and app navigation patterns",
+  "author": { "name": "matheusslg", "url": "https://github.com/matheusslg" },
+  "homepage": "https://github.com/matheusslg/finesse",
+  "repository": "https://github.com/matheusslg/finesse",
+  "license": "MIT",
+  "keywords": ["ui", "ux", "design", "animation", "micro-interactions", "transitions", "frontend"]
+}
