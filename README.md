@@ -17,8 +17,9 @@ AI-built interfaces work, but they tend to look and move the same. finesse gives
 | `ui-animation-principles` | Disney's 12 animation principles applied to UI, timing by frequency of use, easing and duration tokens, avoiding the "AI look" |
 | `ux-laws` | Fitts, hit areas, Hick, Miller, Doherty, Postel, Jakob and staging, with a review checklist |
 | `app-navigation` | 10 alternatives to the default mobile tab bar |
+| `ui-polish` | 10 small visual details: tabular numbers, optical centring, concentric radius, alpha borders, layered shadows, balanced headings, scroll edge fades, tactile presses and more |
 
-Claude reads a skill only when the task calls for it. The four short descriptions add about 400 tokens to a session.
+Claude reads a skill only when the task calls for it. The five short descriptions add about 550 tokens to a session.
 
 ## Install
 
