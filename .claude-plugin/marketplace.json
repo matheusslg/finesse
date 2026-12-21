@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "finesse",
-      "description": "Named micro-interactions, animation principles for interfaces, UX laws and app navigation patterns",
+      "description": "Named micro-interactions, animation principles for interfaces, UX laws, app navigation patterns and visual polish details",
       "source": "./",
       "category": "design"
     }
