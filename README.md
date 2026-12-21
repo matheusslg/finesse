@@ -8,7 +8,7 @@ AI-built interfaces work, but they tend to look and move the same. finesse gives
 
 | Skill | Use it for |
 |---|---|
-| `ui-transitions` | 25 named micro-interactions (toggle squash, dark-mode wipe, hold to confirm, number odometer, delete collapse and more), each with how to build it |
+| `ui-transitions` | 40 named micro-interactions (toggle squash, dark-mode wipe, hold to confirm, number odometer, gooey plus reveal, error shake, shimmer text, delete collapse and more), each with how to build it |
 | `ui-animation-principles` | Disney's 12 animation principles applied to UI, timing by frequency of use, easing and duration tokens, avoiding the "AI look" |
 | `ux-laws` | Fitts, hit areas, Hick, Miller, Doherty, Postel, Jakob and staging, with a review checklist |
 | `app-navigation` | 10 alternatives to the default mobile tab bar |
@@ -53,7 +53,7 @@ Also recommended by Sergio Cardenas (@designbysergio): canvas-design (posters), 
 The pattern names and ideas come from short videos by these creators. Descriptions and build notes are rewritten.
 
 - David Feldman (@theecommguy)
-- Charles Liu (@charles.unemployed)
+- Charles Liu (@charles.unemployed), with transitions inspired by Jakub Antalik
 - Arshan Adili (@arshan.adili)
 - Lucas Montano (@lucasmontano)
 
