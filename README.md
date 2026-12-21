@@ -21,6 +21,12 @@ AI-built interfaces work, but they tend to look and move the same. finesse gives
 
 Claude reads a skill only when the task calls for it. The five short descriptions add about 600 tokens to a session.
 
+### Comes with Modern Web Guidance
+
+Installing finesse also installs [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance), from the Chrome, Edge, Firefox and MDN teams. finesse covers how an interface looks, moves and behaves; Modern Web Guidance makes sure it's built with today's native browser features (dialogs and popovers, anchor positioning, View Transitions, container queries, form validation, speed and accessibility) instead of old patterns and heavy JavaScript. In the Chrome team's own tests, Claude Code went from 54% to 93% on 229 web tasks with it.
+
+It adds about 450 tokens to a session and calls `npx modern-web-guidance` when it looks up a guide (Node.js 22 or later). It sends anonymous usage data by default; to turn that off, put `{ "telemetry": false }` in `~/.mwgrc`. It is Google's project under the Apache 2.0 licence and updates from their repository, not this one.
+
 ## Install
 
 In Claude Code:
@@ -30,7 +36,7 @@ In Claude Code:
 /plugin install finesse@finesse
 ```
 
-Using another agent? Copy any folder from `skills/` into that agent's skills directory.
+Using another agent? Copy any folder from `skills/` into that agent's skills directory, and install Modern Web Guidance with `npx modern-web-guidance@latest install`.
 
 ## Use
 
@@ -51,7 +57,6 @@ finesse covers motion, interaction details and UX rules. For overall visual dire
 - [Impeccable](https://github.com/pbakaus/impeccable): commands like polish, audit and critique to pull a UI away from the defaults.
 - [Frontend Design](https://github.com/anthropics/skills): Anthropic's skill, which names the common AI design defaults.
 - [Hallmark](https://github.com/Nutlope/hallmark): builds pages from design themes and checks them in a browser for AI tells.
-- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance): the Chrome, Edge, Firefox and MDN teams' guides to native web features (View Transitions, popovers, anchor positioning, container queries, responsiveness), so the agent builds with the platform instead of old patterns. It sends anonymous usage data by default; set `"telemetry": false` in `~/.mwgrc` to turn that off.
 
 Also recommended by Sergio Cardenas (@designbysergio): canvas-design (posters), GSAP skills (animation), Emil Kowalski's design engineering skill (interaction details) and Three.js skills (3D).
 
