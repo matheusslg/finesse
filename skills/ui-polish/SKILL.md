@@ -1,6 +1,6 @@
 ---
 name: ui-polish
-description: Use when building or reviewing an interface that works but looks slightly off or cheap - numbers that jiggle as they change, icons that look off-centre, nested rounded corners that look wrong, grey borders that clash with coloured backgrounds, flat or fake-looking shadows, headings with one lonely word on the last line, scroll rows cut off with hard edges, buttons that only change colour when pressed - or when asked to polish or refine visual details.
+description: Use when building or reviewing an interface that works but looks slightly off or cheap - numbers that jiggle as they change, icons that look off-centre, nested rounded corners that look wrong, grey borders that clash with coloured backgrounds, flat or fake-looking shadows, headings with one lonely word on the last line, scroll rows cut off with hard edges, buttons that only change colour when pressed - or when a page looks generic, templated or AI-made (filler badges, stray italic words, decorative mono, mock product art, vague headlines), or when asked to polish or refine visual details.
 ---
 
 # UI polish: small visual details
@@ -23,6 +23,24 @@ Ten static details that separate a careful interface from a generated one. Each 
 | Scroll edge fade | A horizontal row cut by a hard edge looks broken, and people miss that it scrolls | `mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent)` on the scroller; fade only the side that has more content when you can (toggle with the scroll position) |
 | Tactile press | A button that only changes colour doesn't feel pressed | `:active { transform: scale(.96) }` with a ~100 ms transition, plus a faint top highlight `box-shadow: inset 0 1px 0 rgb(255 255 255 / .2)` on filled buttons |
 
+## Cut the AI tells
+Generated pages share the same habits. Before you call a page done, fix each one that is there.
+
+| Tell | Fix |
+|---|---|
+| Filler badges ("New", "✨ AI-powered", "Beta" pills above the headline) | Delete them unless the badge states a real, current fact the visitor needs |
+| Redundant labels (an eyebrow that repeats the heading, "Features" above a features grid) | Drop any label that says what the content already shows |
+| One random word in the headline set in italic or another font | One style for the whole headline; emphasise with wording |
+| Monospace as decoration | Mono only for code, terminal output, keys and tabular data |
+| Mock UI, blobs or stock art where the product should be | Show the real product (a screenshot or a working demo) and make the main feature the largest thing on the page |
+| Generic headlines ("Build faster", "The future of work") | Say what it does and for whom, with a concrete noun or number |
+| The call to action lost among equal buttons | One emphasised call to action per section, in the accent colour; controls inside a product demo stay secondary |
+| No accent colour, or several | One accent colour for actions and the few things that matter; status colours (success, warning, error) and neutrals don't count |
+| Mixed icon sets, stroke widths and sizes | One icon set, one stroke width, one size per context |
+| Decoration on everything (glows, gradients, borders, shadows) | Keep only what carries meaning; depth for what is interactive or on top |
+| Low-contrast grey text | Body text at least 4.5:1, large text 3:1 |
+| Actions that wait in silence | A loading state for anything that waits and short feedback when it finishes (finesse:ui-transitions) |
+
 ## Rules
 - Keep `:focus-visible` outlines; polish never removes them.
 - The press scale is movement: under `prefers-reduced-motion: reduce` keep the colour change and drop the scale.
@@ -35,4 +53,6 @@ Ten static details that separate a careful interface from a generated one. Each 
 - Black shadows on a saturated background: they turn muddy; tint them.
 
 ## Sources
-Ideas from David Feldman (@theecommguy on Instagram): "10 niche design hacks" (Nov 2026). Descriptions and build notes are our own.
+- Ideas from David Feldman (@theecommguy on Instagram): "10 niche design hacks" (Nov 2026).
+- "Cut the AI tells" from Charles Liu (@charles.unemployed on Instagram): "20 ways to unslop AI designs" (Nov 2026).
+- Descriptions and build notes are our own.
