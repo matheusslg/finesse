@@ -51,6 +51,7 @@ finesse covers motion, interaction details and UX rules. For overall visual dire
 - [Impeccable](https://github.com/pbakaus/impeccable): commands like polish, audit and critique to pull a UI away from the defaults.
 - [Frontend Design](https://github.com/anthropics/skills): Anthropic's skill, which names the common AI design defaults.
 - [Hallmark](https://github.com/Nutlope/hallmark): builds pages from design themes and checks them in a browser for AI tells.
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance): the Chrome, Edge, Firefox and MDN teams' guides to native web features (View Transitions, popovers, anchor positioning, container queries, responsiveness), so the agent builds with the platform instead of old patterns. It sends anonymous usage data by default; set `"telemetry": false` in `~/.mwgrc` to turn that off.
 
 Also recommended by Sergio Cardenas (@designbysergio): canvas-design (posters), GSAP skills (animation), Emil Kowalski's design engineering skill (interaction details) and Three.js skills (3D).
 
