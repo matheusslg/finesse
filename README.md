@@ -1,4 +1,9 @@
-# finesse
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img alt="finesse" src="assets/logo-light.svg" height="64">
+  </picture>
+</h1>
 
 UI/UX craft skills for Claude Code.
 
