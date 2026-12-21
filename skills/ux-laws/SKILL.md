@@ -1,6 +1,6 @@
 ---
 name: ux-laws
-description: Use when laying out or reviewing screens, forms, menus, buttons and flows, deciding target sizes, how many options to show, response times or input handling, or when a UI feels slow, crowded, hard to tap, confusing or unfamiliar.
+description: Use when laying out or reviewing screens, forms, menus, buttons and flows, deciding target sizes, how many options to show, response times or input handling, building search results or icon buttons, or when a UI feels slow, crowded, hard to tap, confusing or unfamiliar.
 ---
 
 # UX laws
@@ -22,6 +22,14 @@ Well-known rules about how people use interfaces. Check each screen you build or
 | Stage the focus | Emphasis only works when it is scarce | One primary action per screen; dim the backdrop behind dialogs |
 | Frequency of use | Animation should shrink as usage grows | Everyday controls respond instantly; save flourishes for rare moments |
 
+## Patterns that get missed
+
+| Pattern | What it fixes | How to build | Law |
+|---|---|---|---|
+| Forgiving search | A typo returns nothing | Match with typo tolerance (1 edit for words of 4–7 letters, 2 for longer), ignoring case, accents and plurals; head the results "Results for *sneakers*" with a "Search for *snekers* instead" link; never an empty page | Postel |
+| Icons need labels | People guess what an icon does | A short visible text label beside or under icons in navigation, headers and toolbars; an `aria-label` or tooltip alone isn't enough (touch has no hover) | Jakob |
+| Recently viewed | An item someone looked at is hard to find again | A row of the last 4–8 items, kept in `localStorage`, one tap back; wherever people browse: product pages, search results, the empty cart | Miller (recognition over recall) |
+
 ## Review checklist
 1. Can the main action be hit fast with a thumb, and is every target at least 44×44 px?
 2. Is any menu or choice list longer than it needs to be?
@@ -29,6 +37,7 @@ Well-known rules about how people use interfaces. Check each screen you build or
 4. Do inputs accept the formats real people type?
 5. Is there one clear focus per screen?
 6. Does anything work differently from what people know from other apps, without a good reason?
+7. Does search survive a typo, does every icon have a visible label, and can people get back to what they just viewed?
 
 ## Common mistakes
 - Icon buttons with a 24×24 hit area.
@@ -39,3 +48,4 @@ Well-known rules about how people use interfaces. Check each screen you build or
 ## Sources
 - Jon Yablonski, *Laws of UX* (lawsofux.com).
 - Selection prompted by David Feldman (@theecommguy) and Charles Liu (@charles.unemployed) on Instagram (Nov 2026).
+- Patterns that get missed from David Feldman, "10 design tips for better UX and UI" (Dec 2026); build notes are our own.
